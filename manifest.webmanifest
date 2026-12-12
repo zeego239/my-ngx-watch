@@ -1,0 +1,17 @@
+
+{
+  "name": "MY NGX WATCH",
+  "short_name": "NGX WATCH",
+  "start_url": "/my-ngx-watch/",
+  "scope": "/my-ngx-watch/",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
