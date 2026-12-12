@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="My personal Nigerian stock market dashboard">
+  <title>MY NGX WATCH</title>
+
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #101827;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    h2 { color: #36d399; }
+
+    .ticker-box {
+      background: #1e293b;
+      padding: 15px;
+      border-radius: 12px;
+      margin-top: 20px;
+      overflow: hidden;
+    }
+
+    footer {
+      margin-top: 40px;
+      color: #94a3b8;
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>MY NGX WATCH</h2>
+  <p>Your Nigerian Stock Market Dashboard</p>
+
+  <div class="ticker-box">
+    <div class="kobo-widget" data-widget="ticker-tape">
+      <p class="kobo-credit">
+        <a href="https://koboterminal.com/">NGX stock prices</a>
+        by Kobo Terminal
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    Stock market information powered by Kobo Terminal.
+  </footer>
+
+  <script async src="https://koboterminal.com/widget/embed.js?v=kobo-20261109"></script>
+</body>
+</html>
