@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100"
+        fill="#101827"/>
+  <path d="M90 350 L190 240 L270 290 L420 110"
+        fill="none" stroke="#36d399"
+        stroke-width="28" stroke-linecap="round"/>
+  <path d="M330 110 H420 V200"
+        fill="none" stroke="#36d399"
+        stroke-width="28" stroke-linecap="round"/>
+  <text x="256" y="430" font-size="76"
+        font-weight="bold" text-anchor="middle"
+        fill="white">NGX</text>
+</svg>
